@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Escribe un mensaje personal de respeto y comparte una acción para construir una comunidad inclusiva.">
+  <meta name="theme-color" content="#102653">
+  <title>Yo me comprometo | Unidos contra la Xenofobia</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Unidos contra la Xenofobia, inicio">
+      <img src="assets/logo.svg" alt="">
+      <span class="brand-name">Unidos contra<span>la Xenofobia</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">☰</button>
+    <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
+      <a href="index.html" >Inicio</a><a href="que-es.html" >Qué es</a><a href="experiencias.html" >Experiencias</a><a href="consejos.html" >Consejos</a><a href="colegios.html" >Colegios</a><a href="recursos.html" >Recursos</a>
+      <a href="compromiso.html" class="nav-cta" aria-current="page">♡ Compromiso</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-hero"><div class="container"><span class="eyebrow">Una promesa que empieza contigo</span><h1>Yo me comprometo</h1><p>El cambio también comienza con nuestras decisiones. Escribe un mensaje de respeto y elige cómo quieres ayudar a que otras personas se sientan incluidas.</p></div></section>
+<section class="section"><div class="container commit-layout">
+  <section class="panel"><h2>Deja tu mensaje de respeto</h2><p>Completa este espacio con una promesa sencilla que puedas cumplir en tu vida diaria.</p>
+    <form id="commitment-form">
+      <div class="field"><label for="name">¿Cómo quieres aparecer? (opcional)</label><input id="name" name="name" maxlength="30" placeholder="Ejemplo: Una persona respetuosa"></div>
+      <div class="field"><label for="message">Mi compromiso</label><textarea id="message" name="message" maxlength="240" minlength="8" required placeholder="Me comprometo a escuchar, respetar y no juzgar a nadie por su origen..."></textarea><span class="help-text">Máximo 240 caracteres. No escribas tu dirección, teléfono ni otros datos privados.</span></div>
+      <button class="btn" type="submit">Enviar mi compromiso ♡</button>
+      <p class="form-message" role="status" aria-live="polite"></p>
+    </form>
+    <p class="notice">Este es un ejemplo educativo sin servidor: los mensajes se guardan solamente en el navegador y dispositivo donde los escribas. No se envían a una página pública ni los pueden ver otras personas desde sus celulares.</p>
+  </section>
+  <aside class="panel"><h2>Compromisos en este dispositivo</h2><p>Los mensajes que se escriban aquí aparecerán en este mural local.</p><div id="message-wall" class="message-wall" aria-live="polite"><div class="empty-wall">Cargando mensajes…</div></div></aside>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.svg" alt=""><span>Unidos contra la Xenofobia</span></div>
+        <p class="footer-copy">El respeto empieza cuando reconocemos el valor de cada persona.</p>
+      </div>
+      <div class="footer-links">
+        <a href="que-es.html">Aprender</a><a href="consejos.html">Actuar</a><a href="recursos.html">Recursos</a><a href="compromiso.html">Comprometerse</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span data-year></span> Unidos contra la Xenofobia · Proyecto educativo de concientización.</div>
+  </div>
+</footer>
+<script src="js/app.js" defer></script>
+</body>
+</html>
